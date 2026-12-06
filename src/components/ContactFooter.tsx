@@ -31,8 +31,6 @@ const SERVICE_OPTIONS = [
   'Other Creative Brief',
 ];
 
-const MARQUEE_ITEMS = Array.from({ length: 8 }, (_, index) => index);
-
 function copyTextSafely(value: string): Promise<boolean> {
   if (navigator.clipboard && window.isSecureContext) {
     return navigator.clipboard
@@ -176,31 +174,6 @@ export function ContactFooter({ preselectedService }: ContactFooterProps) {
 
   return (
     <footer className="contact-footer">
-      <div className="contact-ribbon" aria-label="Contact invitation banner">
-        <div className="contact-ribbon__track" aria-hidden="true">
-          <div className="contact-ribbon__group">
-            {MARQUEE_ITEMS.map((idx) => (
-              <span key={`a-${idx}`} className="contact-ribbon__item">
-                <span>Contact Me</span>
-                <span className="contact-ribbon__sep" />
-                <span>Let&apos;s Create</span>
-                <span className="contact-ribbon__sep" />
-              </span>
-            ))}
-          </div>
-          <div className="contact-ribbon__group">
-            {MARQUEE_ITEMS.map((idx) => (
-              <span key={`b-${idx}`} className="contact-ribbon__item">
-                <span>Contact Me</span>
-                <span className="contact-ribbon__sep" />
-                <span>Let&apos;s Create</span>
-                <span className="contact-ribbon__sep" />
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-
       <section id="contact" className="contact-console">
         <div className="wrap contact-console__grid">
           <div className="contact-info">
