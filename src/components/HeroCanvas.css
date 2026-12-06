@@ -1,0 +1,67 @@
+.hero-canvas-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-canvas-fallback {
+  position: absolute;
+  inset: 0;
+  opacity: 0.55;
+  background:
+    radial-gradient(
+      62% 56% at 24% 34%,
+      rgba(255, 255, 255, 0.42) 0%,
+      rgba(255, 255, 255, 0) 72%
+    );
+}
+
+.hero-canvas-sheet {
+  position: absolute;
+  border-radius: 4px;
+  background: rgba(249, 247, 244, 0.34);
+  border: 1px solid rgba(200, 168, 78, 0.28);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-canvas-sheet--left {
+  width: clamp(220px, 26vw, 380px);
+  height: clamp(280px, 34vw, 480px);
+  top: 14%;
+  left: 6%;
+  transform: rotate(-5deg);
+}
+
+.hero-canvas-sheet--center {
+  width: clamp(190px, 22vw, 310px);
+  height: clamp(240px, 28vw, 390px);
+  bottom: 10%;
+  left: 30%;
+  border-color: rgba(45, 106, 106, 0.22);
+  transform: rotate(3deg);
+}
+
+.hero-canvas-sheet--right {
+  width: clamp(210px, 25vw, 360px);
+  height: clamp(260px, 32vw, 440px);
+  top: 12%;
+  right: 7%;
+  transform: rotate(4deg);
+}
+
+.hero-canvas-sheet--accent {
+  width: clamp(200px, 22vw, 320px);
+  height: clamp(120px, 13vw, 190px);
+  bottom: 14%;
+  right: 12%;
+  border-color: rgba(45, 106, 106, 0.25);
+  transform: rotate(-2.5deg);
+}
+
+@media (max-width: 767px) {
+  .hero-canvas-sheet {
+    display: none;
+  }
+}

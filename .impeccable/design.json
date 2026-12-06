@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T15:58:00+05:30",
+  "title": "Design System: Gaurav Rai Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "parchment-ground": {
+        "role": "neutral",
+        "displayName": "Parchment Ground",
+        "canonical": "#f5f1eb",
+        "tonalRamp": ["#24211c", "#423d35", "#696257", "#948b7d", "#bdb4a5", "#dfd8cc", "#f5f1eb", "#faf8f4"]
+      },
+      "stone-hero": {
+        "role": "neutral",
+        "displayName": "Stone Hero",
+        "canonical": "#e8e4dd",
+        "tonalRamp": ["#211f1b", "#3d3932", "#615b50", "#898173", "#b1a898", "#d3ccc0", "#e8e4dd", "#f7f5f2"]
+      },
+      "midnight-ink": {
+        "role": "neutral",
+        "displayName": "Midnight Ink",
+        "canonical": "#1a1a2e",
+        "tonalRamp": ["#0f0f1c", "#1a1a2e", "#2b2b47", "#434366", "#646487", "#8e8ead", "#c4c4d8", "#f0f0f7"]
+      },
+      "editorial-teal": {
+        "role": "primary",
+        "displayName": "Editorial Teal",
+        "canonical": "#2d6a6a",
+        "tonalRamp": ["#0f2929", "#173c3c", "#1e4d4d", "#2d6a6a", "#3a8585", "#64a7a7", "#a5d1d1", "#e8f4f0"]
+      },
+      "brass-gold": {
+        "role": "secondary",
+        "displayName": "Brass Gold",
+        "canonical": "#c8a84e",
+        "tonalRamp": ["#332708", "#574310", "#7d6118", "#a48229", "#c8a84e", "#dbc378", "#f0e6c8", "#faf5e6"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Serif",
+        "purpose": "Hero headline and monumental studio watermark."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Top-level section headings without eyebrow labels."
+      },
+      "title": {
+        "displayName": "Specimen Title",
+        "purpose": "Artwork plate titles, service headings, and modal headers."
+      },
+      "body": {
+        "displayName": "Editorial Body",
+        "purpose": "Bio narrative, briefs, and FAQ copy at 56-65ch measure."
+      },
+      "label": {
+        "displayName": "Specimen Label",
+        "purpose": "Metadata chips, tabular counters, and form labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 2px 6px rgba(26, 26, 46, 0.05), 0 1px 2px rgba(26, 26, 46, 0.06)",
+        "purpose": "Header scrolled elevation and avatar framing."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 8px 24px rgba(26, 26, 46, 0.08), 0 2px 6px rgba(26, 26, 46, 0.04)",
+        "purpose": "Floating studio panels, hero pills, and primary CTA hover."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 20px 48px rgba(26, 26, 46, 0.12), 0 6px 16px rgba(26, 26, 46, 0.06)",
+        "purpose": "Artwork plate hover depth and mobile navigation drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-cinematic",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Modal arrivals, crossfades, and exhibition plate transitions."
+      },
+      {
+        "name": "ease-smooth",
+        "value": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Subtle hover tinting and link state shifts."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "840px" },
+      { "name": "nav", "value": "920px" },
+      { "name": "lg", "value": "1120px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary editorial teal pill button for main navigation and form actions.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Explore Selected Works</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 13px 26px; border-radius: 999px; border: 1.5px solid #2d6a6a; background: #2d6a6a; color: #ffffff; font-family: Inter, sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #1e4d4d; border-color: #1e4d4d; transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid #2d6a6a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary warm-ivory outline pill button for resume download and plate inspection.",
+      "html": "<button class=\"ds-btn-outline\" type=\"button\">Download Resume</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 13px 24px; border-radius: 999px; border: 1.5px solid rgba(26, 26, 46, 0.16); background: rgba(255, 255, 255, 0.55); color: #1a1a2e; font-family: Inter, sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: background-color 0.25s, border-color 0.25s, color 0.25s, transform 0.25s; } .ds-btn-outline:hover { background: #ffffff; border-color: #2d6a6a; color: #1e4d4d; transform: translateY(-2px); } .ds-btn-outline:focus-visible { outline: 2px solid #2d6a6a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter Pill Tab",
+      "kind": "chip",
+      "refersTo": "filter-pill-active",
+      "description": "Discipline category filter pill with tabular project count badge.",
+      "html": "<div style=\"display:flex;gap:8px;\"><button class=\"ds-filter ds-filter-active\" type=\"button\">All Works <span>13</span></button><button class=\"ds-filter\" type=\"button\">Social Media <span>3</span></button></div>",
+      "css": ".ds-filter { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: none; background: transparent; color: #3f3f52; font-family: Inter, sans-serif; font-size: 0.875rem; font-weight: 500; cursor: pointer; } .ds-filter:hover { color: #1a1a2e; } .ds-filter-active { background: #2d6a6a; color: #ffffff; } .ds-filter span { font-size: 0.75rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: rgba(26, 26, 46, 0.08); } .ds-filter-active span { background: rgba(255, 255, 255, 0.2); }"
+    },
+    {
+      "name": "Exhibition Plate Card",
+      "kind": "card",
+      "refersTo": "plate-card",
+      "description": "Archival gallery specimen card keeping badges in the metadata block below the frame.",
+      "html": "<div class=\"ds-plate\"><div class=\"ds-plate-frame\"></div><div class=\"ds-plate-meta\"><h4>Save The Tomorrow</h4><p>Award-Winning Poster · 2025</p><span class=\"ds-badge-gold\">1st Place · $500 Prize</span></div></div>",
+      "css": ".ds-plate { width: 260px; background: #f9f7f4; border: 1px solid rgba(26, 26, 46, 0.1); border-radius: 16px; overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; } .ds-plate:hover { transform: translateY(-4px); box-shadow: 0 20px 48px rgba(26, 26, 46, 0.12); } .ds-plate-frame { height: 150px; background: #e8e4dd; } .ds-plate-meta { padding: 18px 20px 20px; } .ds-plate-meta h4 { margin: 0 0 6px; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.24rem; font-weight: 400; color: #1a1a2e; } .ds-plate-meta p { margin: 0; font-size: 0.85rem; color: #565669; } .ds-badge-gold { display: inline-block; margin-top: 10px; padding: 5px 11px; border-radius: 999px; background: #f0e6c8; color: #7d6118; font-size: 0.74rem; font-weight: 600; }"
+    },
+    {
+      "name": "Dark Brief Select Field",
+      "kind": "input",
+      "description": "Custom-chevron dark-surface select input for the project brief form.",
+      "html": "<div class=\"ds-select-wrap\"><select class=\"ds-select\"><option>YouTube Thumbnail Design</option><option>Social Media Post & Campaign Design</option></select><svg class=\"ds-select-icon\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"m6 9 6 6 6-6\"/></svg></div>",
+      "css": ".ds-select-wrap { position: relative; display: flex; align-items: center; max-width: 340px; background: #23233b; padding: 12px; border-radius: 12px; } .ds-select { width: 100%; min-height: 44px; padding: 11px 42px 11px 14px; appearance: none; border-radius: 12px; border: 1px solid rgba(245, 241, 235, 0.14); background: #1a1a2e; color: #f5f1eb; font-family: Inter, sans-serif; font-size: 0.94rem; } .ds-select:focus-visible { outline: 2px solid #3a8585; outline-offset: 2px; } .ds-select-icon { position: absolute; right: 24px; pointer-events: none; color: rgba(245, 241, 235, 0.72); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Editorial Cinema Stage",
+    "overview": "Built around Gaurav Rai's work as a Graphic Designer & Social Media Handler, the system treats the browser like a warm architectural monograph gallery rather than a generic dark-mode tech showcase. Saturated client posters, YouTube thumbnails, and logos sit inside calm warm-stone (#e8e4dd), parchment (#f5f1eb), and archival paper (#ffffff / #f9f7f4) frames so every design piece commands visual priority without chromatic competition.\n\nDepth comes from subtle layered planes—translucent WebGL studio vellum frames on desktop, soft drop shadows on transparent portrait cutouts, and a high-contrast midnight-ink Lightroom modal (#1a1a2e / #151525) for inspecting uncropped work—while browser chrome (selection, focus rings, scrollbars, underline offsets) is themed consistently from the palette.",
+    "keyCharacteristics": [
+      "Warm tactile light-mode exhibition grounds alternating between stone, parchment, and paper white, anchored by a high-contrast midnight-ink footer finale.",
+      "Self-hosted DM Serif Display (regular & italic) paired with Inter for clean metadata legibility and tabular numerals.",
+      "Authentic aspect-ratio framing (4/5, 1/1, 16/9) with metadata badges placed below artwork plates rather than over artwork faces.",
+      "Purposeful Framer Motion choreography (cubic-bezier(0.16, 1, 0.3, 1)) paired with full prefers-reduced-motion fallbacks and offscreen WebGL pausing."
+    ],
+    "rules": [
+      {
+        "name": "The Artwork-First Contrast Rule",
+        "body": "Neutral grounds remain warm and restrained so client posters, YouTube thumbnails, and logos carry 100% of the chromatic intensity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Unobstructed Plate Rule",
+        "body": "Award and commission tags live in .work-plate__meta below the image frame; never overlay stickers across artwork faces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Kicker Rule",
+        "body": "Section headings stand on their own weight without tiny uppercase eyebrow labels stacked above them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Counts, years, phone numbers, and plate indices use font-variant-numeric: tabular-nums to prevent layout jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Elevation Rule",
+        "body": "Never stack a visible 1px border and a heavy drop shadow on the same resting container; reveal shadow on interaction or omit the border on floating surfaces.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve exact artwork aspect ratios (4/5, 1/1, 16/9) across grid plates, specimen previews, and the Lightroom modal.",
+      "Do pause continuous WebGL loops (frameloop) when scrolled out of view and honor prefers-reduced-motion across Framer Motion and CSS marquees.",
+      "Do keep every contrast pair >= 4.5:1 (#565669 muted ink minimum on #f5f1eb/#ffffff, #f5f1eb on #1a1a2e)."
+    ],
+    "donts": [
+      "Don't place kickers/eyebrows above section headings, use gradient text, or substitute emoji characters for vector icons.",
+      "Don't overlay commission or award badges on top of poster artwork faces.",
+      "Don't include dead href=\"#\" social links or stack both border and ambient shadow on floating cards."
+    ]
+  }
+}
