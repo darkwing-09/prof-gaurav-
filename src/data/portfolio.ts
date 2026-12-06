@@ -99,6 +99,7 @@ export const PROFILE = {
   cutoutWebp: '/images/gaurav_cutout.webp',
   cutoutPng: '/images/gaurav_cutout.png',
   portraitPhoto: '/images/gaurav_photo.jpg',
+  avatarPhoto: '/images/gaurav_avatar.jpg',
 };
 
 export const WORK_CATEGORIES: { id: WorkCategory; label: string }[] = [

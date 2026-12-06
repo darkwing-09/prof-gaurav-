@@ -188,7 +188,7 @@ export function ContactFooter({ preselectedService }: ContactFooterProps) {
 
             <div className="contact-profile-strip">
               <img
-                src={PROFILE.portraitPhoto}
+                src={PROFILE.avatarPhoto}
                 alt={PROFILE.name}
                 className="contact-profile-strip__img"
               />

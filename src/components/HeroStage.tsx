@@ -109,13 +109,37 @@ export function HeroStage({ onSelectWork }: HeroStageProps) {
         <div className="wrap hero-grid">
         <div className="hero-portrait-col">
           <div className="hero-portrait-frame">
+            <svg
+              className="hero-orbit"
+              viewBox="0 0 520 620"
+              fill="none"
+              aria-hidden="true"
+            >
+              <ellipse
+                className="hero-orbit-ring hero-orbit-ring--outer"
+                cx="260"
+                cy="320"
+                rx="236"
+                ry="268"
+                transform="rotate(-13 260 320)"
+              />
+              <ellipse
+                className="hero-orbit-ring hero-orbit-ring--inner"
+                cx="260"
+                cy="332"
+                rx="188"
+                ry="222"
+                transform="rotate(9 260 332)"
+              />
+            </svg>
+
             <picture className="hero-portrait-picture">
               <source srcSet={PROFILE.cutoutWebp} type="image/webp" />
               <img
                 src={PROFILE.cutoutPng}
                 alt={`${PROFILE.name}, ${PROFILE.title}`}
-                width={1086}
-                height={1448}
+                width={1200}
+                height={1529}
                 className="hero-portrait-img"
                 decoding="async"
                 fetchPriority="high"

@@ -197,7 +197,7 @@ export function Navbar() {
             onClick={closeMobileMenu}
           >
             <img
-              src={PROFILE.portraitPhoto}
+              src={PROFILE.avatarPhoto}
               alt=""
               width={38}
               height={38}

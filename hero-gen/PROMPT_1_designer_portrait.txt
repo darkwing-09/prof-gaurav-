@@ -1,0 +1,14 @@
+Restyle this studio portrait of the same young man into a modern graphic-designer hero portrait for his personal portfolio website.
+
+IDENTITY — must stay EXACTLY the same, this is a real person:
+Keep his face completely unchanged: same bone structure, same eyes and eyebrow shape, same nose, same lips, same beard and moustache shape and density, same hairline and hairstyle, same skin tone and skin texture, same age. Do not slim, beautify, airbrush or westernise the face. Preserve fine detail — individual hair strands, beard texture, pores, the small tilak mark on his forehead. He must be instantly recognisable as the same person.
+
+WHAT TO CHANGE:
+1. Wardrobe: replace the formal navy school blazer, light blue shirt, striped tie and crest badge with relaxed creative-professional designer attire — a well-fitted plain charcoal/graphite crew-neck tee under an unbuttoned dark denim or washed-indigo overshirt, sleeves slightly rolled. No logos, no text, no badges.
+2. Pose: shift from a stiff frontal ID-card pose to a relaxed, confident three-quarter turn — body angled about 15 degrees, shoulders loose and natural, head turned slightly back toward the camera, chin level, a subtle warm closed-lip smile and direct eye contact. Confident creative professional, not a passport photo.
+3. Lighting: cinematic studio lighting. Soft warm key light from the upper left shaping the face, gentle fill, and a crisp cool rim light along the right edge of his hair, cheek and shoulder to separate him from the background. Natural contrast and soft falloff — not flat, even, clinical ID lighting.
+4. Framing: head-and-upper-torso portrait, cropped just below mid-chest, head in the upper third, a little headroom.
+
+BACKGROUND: pure flat white (#FFFFFF), completely empty, with clean crisp edges around hair and shoulders so the subject can be cut out cleanly. No props, no icons, no text, no logos, no shadows cast on the background, no gradient, no watermark.
+
+Photorealistic DSLR portrait, 85mm lens look, sharp focus on the eyes, high detail.

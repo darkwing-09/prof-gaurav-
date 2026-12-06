@@ -68,6 +68,8 @@
 }
 
 .hero-portrait-picture {
+  position: relative;
+  z-index: 2;
   display: block;
   width: 100%;
 }
@@ -81,6 +83,34 @@
   object-position: center bottom;
   margin: 0 auto;
   filter: drop-shadow(0 22px 34px rgba(26, 26, 46, 0.16));
+}
+
+/* Orbit rings behind the portrait */
+.hero-orbit {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  width: 118%;
+  left: -9%;
+  height: auto;
+  aspect-ratio: 520 / 620;
+  pointer-events: none;
+}
+
+.hero-orbit-ring {
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.hero-orbit-ring--outer {
+  opacity: 0.2;
+  stroke-dasharray: 3 7;
+}
+
+.hero-orbit-ring--inner {
+  opacity: 0.14;
 }
 
 .hero-credentials {
@@ -512,7 +542,13 @@
 
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 16px;
+  }
+
+  /* Portrait leads on phones: the face is the hero, and the exhibition deck
+     below the copy would otherwise push it past the fold entirely. */
+  .hero-portrait-col {
+    order: 0;
   }
 
   .hero-editorial-col {
@@ -520,10 +556,15 @@
     padding: 0;
   }
 
+  /* Orbit rings are sized off the desktop frame and overflow a short one. */
+  .hero-orbit {
+    display: none;
+  }
+
   .hero-summary {
-    margin-top: 10px;
-    font-size: 0.93rem;
-    line-height: 1.56;
+    margin-top: 9px;
+    font-size: 0.92rem;
+    line-height: 1.52;
   }
 
   .hero-tagline {
@@ -536,12 +577,9 @@
     gap: 10px;
   }
 
-  .hero-portrait-col {
-    order: 2;
-  }
-
   .hero-portrait-img {
-    max-height: 390px;
+    max-height: clamp(226px, 31svh, 288px);
+    filter: drop-shadow(0 14px 24px rgba(26, 26, 46, 0.14));
   }
 
   .exhibition-deck {
@@ -553,12 +591,13 @@
 @media (max-width: 640px) {
   .hero-credentials {
     position: static;
-    margin-top: 14px;
-    margin-bottom: 18px;
+    width: 100%;
+    margin-top: 12px;
+    margin-bottom: 4px;
     max-width: 100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
   }
 
   .hero-credential-pill {
