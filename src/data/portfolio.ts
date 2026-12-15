@@ -334,7 +334,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Graphic Designer & Social Media Handler',
     organization: 'TechDweep',
     employmentType: 'Part-time',
-    period: 'July 2025 – Present',
+    period: 'July 2025 – Dec 2026',
     location: 'Lucknow / Remote',
     highlights: [
       'Design creative social media posts, banners, promotional graphics, and digital marketing content.',

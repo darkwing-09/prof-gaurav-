@@ -1,4 +1,4 @@
 {
-  "prompt": "Client portrait restyled as designer hero: wardrobe + cinematic relight via Gemini 3 Pro Image (hero-gen/PROMPT_1_designer_portrait.txt), background matted out, graded to site palette, base dissolved. Source: hero-gen/original-backup/",
-  "createdAt": "2026-12-06T18:10:00.000Z"
+  "prompt": "Client-supplied studio portrait (hero-gen/source_v3_olive.jpg), background matted with rembg birefnet-portrait, graded to site palette, base dissolved. Previous asset in hero-gen/v2-denim-backup/.",
+  "createdAt": "2026-12-15T17:40:00.000Z"
 }

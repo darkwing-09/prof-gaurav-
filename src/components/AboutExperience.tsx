@@ -136,8 +136,8 @@ export function AboutExperience() {
             <div className="about-bio">
               <p>
                 With 1+ year of graphic design and social media experience—including
-                my current part-time role at <strong>TechDweep</strong> (July
-                2025 – Present)—alongside 2+ years of independent freelance work
+                my part-time role at <strong>TechDweep</strong> (July
+                2025 – Dec 2026)—alongside 2+ years of independent freelance work
                 across <strong>100+ satisfied clients</strong>, I pair clean
                 editorial typography and punchy visual hierarchy with consistent
                 multi-platform publishing across Instagram, Facebook, and

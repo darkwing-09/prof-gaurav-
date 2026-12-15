@@ -21,7 +21,7 @@ Combines agency-paced social media execution (TechDweep part-time Graphic Design
 ## Operating Context
 
 - Location: Lucknow, Uttar Pradesh, India
-- Current Role: Graphic Designer & Social Media Handler (Part-time) at TechDweep (July 2025 – Present)
+- Current Role: Graphic Designer & Social Media Handler (Part-time) at TechDweep (July 2025 – Dec 2026)
 - Freelance Experience: 2+ Years, 100+ satisfied clients across fitness, food, travel, education, tech, and college events
 - Core Tools: Adobe Photoshop, Canva
 - Education: Bachelor of Technology (B.Tech), Electrical Engineering (2026), Dr. A.P.J. Abdul Kalam Technical University (AKTU)

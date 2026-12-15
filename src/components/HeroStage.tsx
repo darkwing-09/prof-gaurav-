@@ -139,7 +139,7 @@ export function HeroStage({ onSelectWork }: HeroStageProps) {
                 src={PROFILE.cutoutPng}
                 alt={`${PROFILE.name}, ${PROFILE.title}`}
                 width={1200}
-                height={1529}
+                height={1600}
                 className="hero-portrait-img"
                 decoding="async"
                 fetchPriority="high"

@@ -13,7 +13,7 @@ interface ProofCredential {
 const PROOF_CREDENTIALS: readonly ProofCredential[] = [
   {
     id: 'techdweep',
-    label: 'TechDweep · Graphic Designer & Social Media Handler (July 2025 – Present)',
+    label: 'TechDweep · Graphic Designer & Social Media Handler (July 2025 – Dec 2026)',
     icon: Briefcase,
     tone: 'teal',
   },
